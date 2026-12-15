@@ -75,3 +75,4 @@ In the `KeySwitches` subfolder of the presets directory, as `.ksw` files that ca
 Cinesamples and Cinewinds are trademarks of Cinesamples, Inc. This page describes the Windows release of Cinewinds Core and is not affiliated with or endorsed by the vendor. Sample content and patch names remain the property of their respective owners.
 
 <!-- m:ab15b40570 -->
+
